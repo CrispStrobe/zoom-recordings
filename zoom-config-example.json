@@ -1,0 +1,10 @@
+{
+  "account_id": "YOUR_ACCOUNT_ID",
+  "client_id": "YOUR_CLIENT_ID",
+  "client_secret": "YOUR_CLIENT_SECRET",
+  "download_dir": "./recordings",
+  "naming_pattern": "{account}/{date}/{title}",
+  "skip_existing": true,
+  "max_retries": 3,
+  "max_workers": 3
+}
